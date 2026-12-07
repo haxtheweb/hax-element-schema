@@ -1,4 +1,10 @@
 # hax-element-schema
+
+[![Project Status: Active – The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
+[![validate](https://github.com/haxtheweb/hax-element-schema/actions/workflows/validate.yml/badge.svg?branch=master)](https://github.com/haxtheweb/hax-element-schema/actions/workflows/validate.yml?query=branch%3Amaster)
+[![Published on npm](https://img.shields.io/npm/v/@haxtheweb/hax-element-schema?style=flat)](https://www.npmjs.com/package/@haxtheweb/hax-element-schema)
+[![License](https://img.shields.io/github/license/haxtheweb/hax-element-schema)](https://github.com/haxtheweb/hax-element-schema/blob/master/LICENSE)
+
 📖 **[Browse the rendered docs](https://haxtheweb.github.io/hax-element-schema/)**
 
 Documentation for `HAXElementSchema`, the lightweight object format HAX uses as a virtual DOM representation before converting to real DOM nodes.
